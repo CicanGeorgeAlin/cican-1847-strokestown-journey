@@ -91,3 +91,31 @@ This register distinguishes institutional descriptions of archival material from
 - Identify the archival source and reference behind each ship manifest, quarantine/death entry and Canadian settlement record.
 - Consult the full text of *Hunger and Hope* and record chapter-level bibliographic details and page references.
 - Request guidance from the Strokestown Park archivist on citation conventions and permitted reuse.
+
+## Additional archival access references
+
+## SRC-007 — National Famine Way: What Happened to the 1,490?
+
+- **Institution:** National Famine Way.
+- **Title:** What Happened to the 1,490?
+- **URL:** https://nationalfamineway.ie/history/what-happened-to-the-1490/
+- **Type:** Research gateway and online presentation of handwritten emigrant lists.
+- **Relevance:** The page presents handwritten emigrant lists from Strokestown Park Archive and describes ongoing research into survivors and descendants.
+- **Use:** Priority access point for inspecting the displayed list images and following the research trail.
+- **Limitations:** Establish whether the displayed images are complete, selected, derivative or annotated copies; establish their exact archival reference before treating them as STR/1A/148.
+- **Rights:** View and cite the page; do not assume permission to download, OCR, reproduce or redistribute images or transcriptions.
+
+## SRC-008 — Strokestown Park Famine Archive
+
+- **Institution:** Strokestown Park / National Famine Museum.
+- **Title:** Strokestown Park Archive.
+- **URL:** https://strokestownpark.ie/strokestown-park-archive/
+- **Type:** Institutional archive description and research contact.
+- **Relevance:** Describes the collection, its cataloguing and digitisation, and invites research enquiries to the archive.
+- **Use:** Contact the archivist to confirm access, citation conventions, digital surrogates and reproduction/transcription permissions.
+- **Limitations:** Collection-level description does not replace item-level consultation.
+- **Rights:** Follow the archive's instructions for access and reuse.
+
+## New archival access distinction
+
+The project now tracks four separate record classes: (1) STR/1A/148, (2) handwritten emigrant lists presented by the National Famine Way, (3) later compiled lists and memorial representations, and (4) independent passenger, ship-arrival and quarantine records. Their relationship must be demonstrated from item-level evidence; similar names or totals are not enough.
