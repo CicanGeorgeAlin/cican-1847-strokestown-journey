@@ -119,3 +119,17 @@ This register distinguishes institutional descriptions of archival material from
 ## New archival access distinction
 
 The project now tracks four separate record classes: (1) STR/1A/148, (2) handwritten emigrant lists presented by the National Famine Way, (3) later compiled lists and memorial representations, and (4) independent passenger, ship-arrival and quarantine records. Their relationship must be demonstrated from item-level evidence; similar names or totals are not enough.
+
+## SRC-009 — Strokestown 1490 Famine Emigrant List (compiled PDF)
+
+- **Host:** National Famine Way.
+- **Title:** Strokestown 1490 Famine Emigrant List.
+- **Credit shown:** Professor Mark McGowan, University of Toronto.
+- **URL:** https://nationalfamineway.ie/wp-content/uploads/2017/05/Strokestown1490FamineEmigrantList-1.pdf
+- **Type:** Compiled research list / secondary dataset, presented as a PDF.
+- **Fields exposed in extracted table:** Head of Family, Surname, No. in Family, BNA, County, USA, County.
+- **Relevance:** Discovery index for names, family-size values and possible North American settlement leads.
+- **Limitations:** Extracted text contains apparent missing/shifted cells and unstructured material after tables. Abbreviations need a source key. This is not the original 1847 handwritten STR/1A/148 list. Settlement fields require independent corroboration.
+- **Use:** Page-image inspection and double-checked pilot transcription only before considering a structured derivative dataset.
+- **Rights:** Public availability and attribution do not establish permission to reproduce or redistribute the table or PDF images.
+
