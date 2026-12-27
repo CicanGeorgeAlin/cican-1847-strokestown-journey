@@ -21,6 +21,8 @@
 - Stage 2 research foundation now includes an initial source register (six institutional/archive/scholarly references) and a conservative person/family data model.
 - Initial research review identified unresolved counting and passenger-manifest discrepancies; no individual emigrant records have been transcribed or published.
 - Added an archival access and transcription protocol distinguishing STR/1A/148, online handwritten lists, later compilations and independent passenger/quarantine records.
+- Inspected the National Famine Way's published compiled 1,490-list PDF. Its extracted table headings are recorded, but apparent missing/shifted cells, undefined abbreviations and unstructured trailing text make direct bulk import unsafe.
+- Added a preliminary PDF audit and registered the compiled PDF separately from the original 1847 archival list. A small sample is retained only as OCR/text-extraction diagnostics, not as verified emigrant records.
 - Expanded the source register with the National Famine Way handwritten-list research gateway and Strokestown Park archive access/contact page.
 - Added explicit transcription quality gates: exact folio/image locators, source-faithful spelling, double review, field-level uncertainty and rights checks.
 - A route-illustration caption now explicitly warns that the graphic is conceptual and not a navigation map.
@@ -34,11 +36,11 @@
 | Stage | Verified progress | Current position |
 |---|---:|---|
 | 1. Website foundation and design | 70% | First visual design, responsive layout, learning pathways and evidence labels committed. Live deployment, founder approval, photo rights, accessibility and performance testing remain. |
-| 2. Historical archive and research | 8% | Initial source register, person/family data model and archival access/transcription protocol committed; original folio inspection and person-level transcription not started. |
+| 2. Historical archive and research | 10% | Source register, person/family model, archival protocol and preliminary audit of the published compiled-list PDF committed; original handwritten folio inspection and verified person-level transcription not started. |
 | 3. Walking application and fieldwork | 0% | Not started. |
 | 4. Documentary, publications and legacy | 0% | Not started. |
 
-**Overall progress: 19.5%** (equal-weight average of the four stages: 70%, 8%, 0%, 0%).
+**Overall progress: 20%** (equal-weight average of the four stages: 70%, 10%, 0%, 0%).
 
 Percentages are checklist estimates, not a claim that the project is complete. Design components do not count as a completed historical archive or tested walking application.
 
@@ -64,7 +66,7 @@ New refinements:
 1. Founder reviews the current design in the live browser.
 2. Confirm image permissions and replace any unsuitable prototype assets.
 3. Verify deployment and test the site on real mobile devices and with accessibility tools.
-4. Confirm the exact relationship between STR/1A/148 and the handwritten emigrant lists presented online; inspect original images and obtain archive guidance before transcribing any emigrant records.
+4. Inspect the PDF page images and verify its structure and abbreviation key; then establish the exact relationship between STR/1A/148 and the handwritten emigrant list before any person-level transcription.
 
 ## Change log
 
@@ -82,3 +84,5 @@ New refinements:
 - 2026-12-27 — Clarified the conceptual route illustration, corrected hero-image description and improved keyboard operation of the mobile menu.
 
 - 2026-12-27 — Added an archival access and transcription protocol; expanded the source register with the handwritten emigrant-list research gateway and archive access page.
+
+- 2026-12-27 — Inspected the National Famine Way compiled 1,490-list PDF text layer; documented extraction defects and prohibited bulk import pending visual page review.
