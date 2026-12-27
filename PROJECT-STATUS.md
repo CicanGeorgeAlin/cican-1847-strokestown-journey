@@ -13,8 +13,11 @@
 - Added visible evidence-status labels: Documented, Interpretation and Unverified.
 - Source-level verification completed after the latest commit.
 - Founder portrait added to `assets/images/founder-cican-george-alin.webp` and connected to a responsive founder section on the homepage.
+- Expanded the founder section into a first-person family remembrance dedication, using the family details supplied by the founder.
+- Added `ASSET-REGISTER.md` to inventory homepage images and explicitly track provenance, permissions and attribution requirements.
+- Source inspection confirms document language, viewport metadata, title, description, canonical URL, navigation/main/footer landmarks, reduced-motion CSS and local founder portrait reference. The skip-navigation link is present as `.skip` (not `.skip-link`). This is source-level inspection, not a full accessibility audit.
 - GitHub Pages live deployment remains unverified through the available browser connection.
-- Prototype image reuse permissions and final attribution still require review.
+- Rights and attribution for four unique third-party homepage images remain unverified; see `ASSET-REGISTER.md`. Do not assume public hosting grants reuse permission.
 - Historical archive, verified emigrant profiles and source catalogue are not yet built.
 - Walking application and documentary publications are not yet built.
 
@@ -62,3 +65,6 @@ New refinements:
 - 2026-12-27 — Added design direction document and image-rights requirements.
 - 2026-12-27 — Added audience learning pathways and visible evidence-status labels.
 - 2026-12-27 — Added the founder portrait image asset and homepage introduction section.
+- 2026-12-27 — Expanded the founder story with the family remembrance dedication.
+- 2026-12-27 — Added the image asset and rights register; recorded the outstanding permissions review.
+- 2026-12-27 — Completed a source-level homepage metadata, landmark and responsive-motion check; live deployment and real-device testing remain unverified.
