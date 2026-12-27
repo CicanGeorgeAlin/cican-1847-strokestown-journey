@@ -20,6 +20,9 @@
 - Rights and attribution for four unique third-party homepage images remain unverified; see `ASSET-REGISTER.md`. Do not assume public hosting grants reuse permission.
 - Stage 2 research foundation now includes an initial source register (six institutional/archive/scholarly references) and a conservative person/family data model.
 - Initial research review identified unresolved counting and passenger-manifest discrepancies; no individual emigrant records have been transcribed or published.
+- Added an archival access and transcription protocol distinguishing STR/1A/148, online handwritten lists, later compilations and independent passenger/quarantine records.
+- Expanded the source register with the National Famine Way handwritten-list research gateway and Strokestown Park archive access/contact page.
+- Added explicit transcription quality gates: exact folio/image locators, source-faithful spelling, double review, field-level uncertainty and rights checks.
 - A route-illustration caption now explicitly warns that the graphic is conceptual and not a navigation map.
 - Mobile navigation now supports Escape-key closure and focus return.
 - Hero photograph alt text/caption corrected to describe the Royal Canal landscape shown.
@@ -31,11 +34,11 @@
 | Stage | Verified progress | Current position |
 |---|---:|---|
 | 1. Website foundation and design | 70% | First visual design, responsive layout, learning pathways and evidence labels committed. Live deployment, founder approval, photo rights, accessibility and performance testing remain. |
-| 2. Historical archive and research | 5% | Initial source register and person/family data model committed; archival transcription and individual records not started. |
+| 2. Historical archive and research | 8% | Initial source register, person/family data model and archival access/transcription protocol committed; original folio inspection and person-level transcription not started. |
 | 3. Walking application and fieldwork | 0% | Not started. |
 | 4. Documentary, publications and legacy | 0% | Not started. |
 
-**Overall progress: 18.75%** (equal-weight average of the four stages: 70%, 5%, 0%, 0%).
+**Overall progress: 19.5%** (equal-weight average of the four stages: 70%, 8%, 0%, 0%).
 
 Percentages are checklist estimates, not a claim that the project is complete. Design components do not count as a completed historical archive or tested walking application.
 
@@ -61,7 +64,7 @@ New refinements:
 1. Founder reviews the current design in the live browser.
 2. Confirm image permissions and replace any unsuitable prototype assets.
 3. Verify deployment and test the site on real mobile devices and with accessibility tools.
-4. Inspect the digitised STR/1A/148 list and establish a page-level transcription workflow before entering any emigrant records.
+4. Confirm the exact relationship between STR/1A/148 and the handwritten emigrant lists presented online; inspect original images and obtain archive guidance before transcribing any emigrant records.
 
 ## Change log
 
@@ -77,3 +80,5 @@ New refinements:
 - 2026-12-27 — Added an initial six-item source register, recording institutional, archival and scholarly sources plus unresolved counting and ship-manifest questions.
 - 2026-12-27 — Added a person/family data model that preserves source assertions, conflicting evidence and unknown outcomes.
 - 2026-12-27 — Clarified the conceptual route illustration, corrected hero-image description and improved keyboard operation of the mobile menu.
+
+- 2026-12-27 — Added an archival access and transcription protocol; expanded the source register with the handwritten emigrant-list research gateway and archive access page.
