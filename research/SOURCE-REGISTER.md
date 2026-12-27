@@ -133,3 +133,7 @@ The project now tracks four separate record classes: (1) STR/1A/148, (2) handwri
 - **Use:** Page-image inspection and double-checked pilot transcription only before considering a structured derivative dataset.
 - **Rights:** Public availability and attribution do not establish permission to reproduce or redistribute the table or PDF images.
 
+
+## SRC-009 supplementary inspection note
+
+The web PDF parser identifies this as a **three-page PDF**. Its extracted text merges at least two row transitions across page boundaries (Pat McNally / James Caraher; John Dorsey / Brian Connor) and contains additional annotations or notes on the final page. These are parser observations only; page images could not be rendered in the research viewer during this review. See [Page Structure Review](PUBLISHED-1490-LIST-PAGE-STRUCTURE-REVIEW.md). No person-level row is approved as a verified transcription.
