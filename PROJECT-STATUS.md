@@ -6,51 +6,57 @@
 
 ## Current verified state
 
-- Repository: public and accessible.
-- Homepage: first visual redesign committed as a vibrant, image-led, family-aware historical discovery experience.
-- Design direction: documented in `DESIGN-DIRECTION.md`.
-- Core navigation, responsive breakpoints, semantic page sections, descriptive image alt text, skip link and reduced-motion handling are present in the homepage source.
-- The redesigned homepage was fetched from GitHub after commit for source-level verification.
-- GitHub Pages: deployment could not be independently confirmed through the available browser connection; do not treat the live URL as verified until checked in a normal browser.
-- Prototype photography: image reuse permissions and final attribution still require review.
-- Historical archive: not started.
-- Walking application: not started.
-- Documentary and publications: not started.
+- Repository is public and the homepage redesign is committed.
+- The visual direction is documented in `DESIGN-DIRECTION.md`.
+- Homepage includes a vibrant image-led layout, family learning section, illustrated route concept and international context.
+- Added three audience pathways: young explorers, families/learners and researchers.
+- Added visible evidence-status labels: Documented, Interpretation and Unverified.
+- Source-level verification completed after the latest commit.
+- GitHub Pages live deployment remains unverified through the available browser connection.
+- Prototype image reuse permissions and final attribution still require review.
+- Historical archive, verified emigrant profiles and source catalogue are not yet built.
+- Walking application and documentary publications are not yet built.
 
 ## Stage progress
 
 | Stage | Verified progress | Current position |
 |---|---:|---|
-| 1. Website foundation and design | 60% | Initial site foundation and first visual redesign committed. Live deployment, founder design approval, image-rights review, device testing, accessibility and performance checks remain. |
+| 1. Website foundation and design | 70% | First visual design, responsive layout, learning pathways and evidence labels committed. Live deployment, founder approval, photo rights, accessibility and performance testing remain. |
 | 2. Historical archive and research | 0% | Not started. |
 | 3. Walking application and fieldwork | 0% | Not started. |
 | 4. Documentary, publications and legacy | 0% | Not started. |
 
-**Overall progress: 15%** (equal-weight average of the four stages).
+**Overall progress: 17.5%** (equal-weight average of the four stages).
 
-Percentages are checklist estimates, not a claim that the project is complete. A visual prototype is not a production-ready historical archive.
+Percentages are checklist estimates, not a claim that the project is complete. Design components do not count as a completed historical archive or tested walking application.
 
-## Current design decision
+## Current design direction
 
-The original dark, restrained homepage has been replaced with a warm, colourful, image-led direction. The new design aims to welcome children, families, students, researchers and international visitors while preserving a respectful, evidence-first treatment of the famine and the emigrants.
+The approved first visual direction is warm, colourful, image-led and welcoming. It is intended for children, families, students, researchers, descendants and international visitors while maintaining a respectful and evidence-first treatment of the 1847 famine emigrants.
 
-The page includes:
-- Large visual hero and clear project introduction.
-- Historical figures presented as context, not as the whole story.
-- Discovery cards for people, evidence and places.
-- A family-learning section with an original illustration.
-- An illustrated route concept from Strokestown to Dublin and beyond.
-- International context, research principles and a clear distinction between remembrance and reenactment.
+New refinements:
+- Age-aware entry points for young explorers, families/learners and researchers.
+- Visible evidence labels for Documented, Interpretation and Unverified information.
+- Clearer pathways into the archive without inventing biographical details or simplifying unverified history.
 
-## Deployment and next actions
+## Important production safeguards
 
-1. Open the GitHub Pages URL in a normal browser and confirm the redesigned homepage is visible: https://cicangeorgealin.github.io/cican-1847-strokestown-journey/
-2. Founder reviews the first visual direction and provides design changes.
-3. Confirm permissions/licences for every prototype photograph before production use.
-4. Complete actual Android/mobile, keyboard, screen-reader, performance and broken-link checks.
+- Prototype images are not assumed to be free to reuse. Verify rights, permissions and attribution or replace them with original/licensed material.
+- Age-appropriate educational copy must be reviewed for accuracy and suitability before publication.
+- Individual emigrant profiles must be built from traceable sources; unknowns remain unknown.
+- The historical route, modern trail and founder's GPS track remain distinct datasets.
+- Audio narration, interactive maps and multilingual translations should be added only with verified content, source/rights checks and suitable testing.
+
+## Next actions
+
+1. Founder reviews the current design in the live browser.
+2. Confirm image permissions and replace any unsuitable prototype assets.
+3. Verify deployment and test the site on real mobile devices and with accessibility tools.
+4. Begin the historical source register and verified person/family records.
 
 ## Change log
 
 - 2026-12-27 — Initial repository foundation and research standards committed.
-- 2026-12-27 — Replaced the first dark editorial homepage with the first vibrant, family-aware visual discovery prototype.
-- 2026-12-27 — Added design direction and documented image-rights and testing requirements.
+- 2026-12-27 — Replaced dark editorial homepage with vibrant, family-aware visual discovery prototype.
+- 2026-12-27 — Added design direction document and image-rights requirements.
+- 2026-12-27 — Added audience learning pathways and visible evidence-status labels.
