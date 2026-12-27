@@ -40,6 +40,7 @@ Do not upload complete copyrighted books, articles, archival scans or third-part
 - [Source Register](SOURCE-REGISTER.md) — initial institutional, archival and scholarly source inventory, including unresolved discrepancies.
 - [Person and Family Data Model](PERSON-AND-FAMILY-DATA-MODEL.md) — proposed record structure and source-assertion rules. No emigrant person records have been entered yet.
 - [Archival Access and Transcription Protocol](ARCHIVAL-ACCESS-AND-TRANSCRIPTION.md) — distinguishes STR/1A/148, the online handwritten lists, later compilations and passenger records; sets the transcription quality gates.
+- [Published 1,490 List — Preliminary Audit](PUBLISHED-1490-LIST-PRELIMINARY-AUDIT.md) — reviews the compiled PDF's table structure, extracted-text problems, abbreviations and safe verification workflow.
 
 ## Initial research priorities
 
