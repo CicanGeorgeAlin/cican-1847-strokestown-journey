@@ -35,6 +35,11 @@ Do not turn absence of evidence into a definite claim. Do not invent a person's 
 
 Do not upload complete copyrighted books, articles, archival scans or third-party photographs unless reuse is permitted. Record whether material is public domain, openly licensed, permission-cleared, link-only or restricted. Mark transcriptions as transcriptions and retain spelling and omissions faithfully; use brackets for editorial additions.
 
+## Working documents
+
+- [Source Register](SOURCE-REGISTER.md) — initial institutional, archival and scholarly source inventory, including unresolved discrepancies.
+- [Person and Family Data Model](PERSON-AND-FAMILY-DATA-MODEL.md) — proposed record structure and source-assertion rules. No emigrant person records have been entered yet.
+
 ## Initial research priorities
 
 1. Establish the authoritative list of emigrants and family groupings.
