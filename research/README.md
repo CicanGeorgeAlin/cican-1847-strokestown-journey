@@ -41,6 +41,7 @@ Do not upload complete copyrighted books, articles, archival scans or third-part
 - [Person and Family Data Model](PERSON-AND-FAMILY-DATA-MODEL.md) — proposed record structure and source-assertion rules. No emigrant person records have been entered yet.
 - [Archival Access and Transcription Protocol](ARCHIVAL-ACCESS-AND-TRANSCRIPTION.md) — distinguishes STR/1A/148, the online handwritten lists, later compilations and passenger records; sets the transcription quality gates.
 - [Published 1,490 List — Preliminary Audit](PUBLISHED-1490-LIST-PRELIMINARY-AUDIT.md) — reviews the compiled PDF's table structure, extracted-text problems, abbreviations and safe verification workflow.
+- [Published 1,490 List — Page Structure Review](PUBLISHED-1490-LIST-PAGE-STRUCTURE-REVIEW.md) — records the three-page structure, row-merging at page breaks, repeated names and ambiguous appended notes.
 
 ## Initial research priorities
 
