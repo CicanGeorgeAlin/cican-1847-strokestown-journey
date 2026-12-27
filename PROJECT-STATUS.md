@@ -12,6 +12,7 @@
 - Added three audience pathways: young explorers, families/learners and researchers.
 - Added visible evidence-status labels: Documented, Interpretation and Unverified.
 - Source-level verification completed after the latest commit.
+- Founder portrait added to `assets/images/founder-cican-george-alin.webp` and connected to a responsive founder section on the homepage.
 - GitHub Pages live deployment remains unverified through the available browser connection.
 - Prototype image reuse permissions and final attribution still require review.
 - Historical archive, verified emigrant profiles and source catalogue are not yet built.
@@ -60,3 +61,4 @@ New refinements:
 - 2026-12-27 — Replaced dark editorial homepage with vibrant, family-aware visual discovery prototype.
 - 2026-12-27 — Added design direction document and image-rights requirements.
 - 2026-12-27 — Added audience learning pathways and visible evidence-status labels.
+- 2026-12-27 — Added the founder portrait image asset and homepage introduction section.
