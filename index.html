@@ -128,6 +128,7 @@
   const navigation=document.getElementById('navigation');
   menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!open));navigation.classList.toggle('open',!open);});
   navigation.addEventListener('click',event=>{if(event.target.closest('a')){menuButton.setAttribute('aria-expanded','false');navigation.classList.remove('open');}});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&navigation.classList.contains('open')){menuButton.setAttribute('aria-expanded','false');navigation.classList.remove('open');menuButton.focus();}});
 </script>
 </body>
 </html>
