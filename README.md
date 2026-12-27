@@ -36,3 +36,12 @@ Foundation homepage created. GitHub Pages activation and live-site verification 
 ## Credits and independence
 
 This is an independent CICAN project. It is not the official website or application of the National Famine Way. Historical data, route alignments and third-party material will be attributed to their respective sources.
+
+
+## Project controls
+
+- [Development plan](DEVELOPMENT-PLAN.md)
+- [Current project status](PROJECT-STATUS.md)
+- [Design direction](DESIGN-DIRECTION.md)
+- [Image asset and rights register](ASSET-REGISTER.md)
+- [Historical research standards](research/README.md)
